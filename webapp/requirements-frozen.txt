@@ -68,7 +68,7 @@ supabase==2.16.0
 supafunc==0.10.2
 twilio==9.3.0
 typing_extensions==4.15.0
-urllib3==2.6.3
+urllib3==2.8.0
 uvicorn==0.27.0
 uvloop==0.22.1
 watchfiles==1.1.1
